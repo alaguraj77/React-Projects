@@ -1,0 +1,61 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", serif;
+}
+
+.app-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 300px;
+    text-align: center;
+    background-color: rgb(109, 106, 106);
+}
+
+.app-container .pro {
+    padding: 3px 7px;
+
+}
+
+.buttons {
+    margin-top: 5px;
+}
+
+.online {
+    background-color: green;
+    color: wheat;
+}
+
+.offline {
+    background-color: red;
+    color: #fff;
+}
+
+.buttons .Message {
+    background-color: blue;
+    color: white;
+    padding: 5px 18px;
+    border: none;
+    margin-right: 5px;
+    outline: 1px solid white;
+}
+
+.buttons .Following {
+    outline: 1px solid blue;
+
+    padding: 5px 18px;
+    border: none;
+}
+
+.skills {
+    display: flex;
+    flex-direction: column;
+}
+
+.skills ul {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+} */

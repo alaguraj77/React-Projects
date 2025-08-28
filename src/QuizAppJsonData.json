@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "Qustion": "Who Is Hit-Man",
+        "Answers": [
+            "Kohli",
+            "Rohit",
+            "Gayle",
+            "AB Devilliers"
+        ],
+        "CorrectAnswer": "Rohit"
+    },
+    {
+        "id": 2,
+        "Qustion": "Who Is Mr.fixit",
+        "Answers": [
+            "Dravid",
+            "Williamson",
+            "Steve Smith",
+            "Joe Root"
+        ],
+        "CorrectAnswer": "Steve Smith"
+    },
+    {
+        "id": 3,
+        "Qustion": "Which team won most number of ipl title",
+        "Answers": [
+            "Mumbai",
+            "Chennai",
+            "Kolkata",
+            "Chennai&Mumbai"
+        ],
+        "CorrectAnswer": "Chennai&Mumbai"
+    }
+]

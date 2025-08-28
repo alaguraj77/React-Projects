@@ -1,0 +1,32 @@
+/* *{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    background-color: #344e41;
+    width: 100vw;
+    height: 100vh;
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+}
+.app-container{
+    height: 400px;
+    padding:10px 20px;
+    width: 300px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.img-container{
+    width: 100%;
+    height: 200px;
+    background-image: url(https://png.pngtree.com/element_our/sm/20180515/sm_5afafeb131875.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+input[type="number"],select{
+    display: block;
+    width: 100%;
+} */
